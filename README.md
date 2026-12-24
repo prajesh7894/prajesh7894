@@ -50,9 +50,9 @@ I am a cybersecurity professional and full-stack engineer who specializes in fin
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| 🛡️ **[RepoGuard](https://github.com/prajesh7894/RepoGuard)** | An enterprise-grade, real-time GitHub repository security scanner. Detects hardcoded secrets, misconfigurations, and severe code vulnerabilities dynamically. | `FastAPI`, `React`, `SQLite`, `Tailwind` |
-| 🏰 **[AegisSec](https://github.com/prajesh7894/AegisSec)** | Comprehensive Enterprise Vulnerability Assessment & Security Operations Platform. | `Python`, `TypeScript` |
-| 📦 **[AssetFlow](https://github.com/prajesh7894/AssetFlow)** | Enterprise Asset & Resource Management System designed for high-availability tracking. | `TypeScript`, `React` |
+|**[RepoGuard](https://github.com/prajesh7894/RepoGuard)** | An enterprise-grade, real-time GitHub repository security scanner. Detects hardcoded secrets, misconfigurations, and severe code vulnerabilities dynamically. | `FastAPI`, `React`, `SQLite`, `Tailwind` |
+|**[AegisSec](https://github.com/prajesh7894/AegisSec)** | Comprehensive Enterprise Vulnerability Assessment & Security Operations Platform. | `Python`, `TypeScript` |
+|**[AssetFlow](https://github.com/prajesh7894/AssetFlow)** | Enterprise Asset & Resource Management System designed for high-availability tracking. | `TypeScript`, `React` |
 
 ---
 
